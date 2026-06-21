@@ -1,8 +1,10 @@
 # Gamehub
 
-A front-end webshop concept for a digital game store, built with HTML, CSS, and JavaScript.
+A front-end webshop concept for a digital game store, built with HTML and CSS. The project reflects a basic e-commerce experience, including product browsing, product details, and checkout flow.
 
-### Live demo: https://morty-gamehub.netlify.app/
+## Live demo
+
+https://morty-gamehub.netlify.app/
 
 ## Pages
 
@@ -18,14 +20,14 @@ A front-end webshop concept for a digital game store, built with HTML, CSS, and 
 - HTML
 - CSS
 
-### Running locally
-
-Clone the repo and open liveserver. There is no build step or dependencies required.
+### Getting started
 
 ```
-bashgit clone git@github.com:Mortmeister/Gamehub.git
+git clone git@github.com:Mortmeister/Gamehub.git
 cd gamehub
 ```
+
+Open index.html in your browser or use Live Server.
 
 ## Report
 
